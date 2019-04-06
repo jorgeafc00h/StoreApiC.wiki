@@ -1,13 +1,30 @@
 # Welcome to the StoreApiC wiki!
 
 # General and simple documentation
+the api should start automatically and seed database with EF core migrations and Polly library for retry and availability with resiliency approach.
 
-Start Visual studio as administrator.
+### Start Visual studio as administrator.
 
 # Design pattern and naming convention 
-* aviod install unecessary nuget packages
-* the main goal is keep code clean at StoreApi api project by avoiding install packages directly in the project the required packages should be managed in a separate libs and inject required dependencies using asp.net core dependency injction standard 
+### Description
+StoreAPi is a small restful service created using solid design principles such as Separation of concerns (SoC)
+and dependency injection from asp.net core 
+
+## Project Structure
+### * Building Blocks
+contains libraries with common logic that can be used for other projects such as web API Extensions, models,
+### * Store Service
+contains libraires StoreApi with the implementation for business logic, database context, IdentityServer 4 implementation 
+all of them in a separate libraries to develop a solution with a high maintainability Index 
+### * Tests
+contains integration tests to validate the auth. logic and business logic using mock data.
+
+### Packaging approach 
+
+* Aviod install unecessary nuget packages
+* The main goal is keep code clean at StoreApi api project by avoiding install packages directly in the project the required packages should be managed in a separate libs and inject required dependencies using asp.net core dependency injection standard 
  
+
 
 # Asp.net Core web API analyzers
 
