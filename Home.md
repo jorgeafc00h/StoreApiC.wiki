@@ -95,5 +95,7 @@ in the project integration testing you can find postman collection that should c
 StoreApi Coding Test.postman_collection.json
 
 ### Environments (both for local test and Azure demo api)
+
 StoreApi.postman_environment.json
+
 storeapi-Azure.postman_environment.json
