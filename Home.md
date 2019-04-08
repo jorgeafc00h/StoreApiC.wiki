@@ -3,7 +3,7 @@
 # General and simple documentation
 the api should start automatically and seed database with EF core migrations and Polly library for retry and availability with resiliency approach.
 
-### Start Visual studio as administrator.
+## Start Visual studio as administrator.
 
 # Design pattern and naming convention 
 ### Description
