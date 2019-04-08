@@ -75,13 +75,13 @@ POST
 /api/Products/search/{filter}
 
 PUT
-/api/Products/AddStock/{productId,quantity}
+/api/Products/AddStock/{productId}
 
 PUT
-/api/Products/RemoveStock/{productId,quantity}
+/api/Products/RemoveStock/{productId}
 
 PUT
-/api/Products/AddSale/{productId,quantity}
+/api/Products/AddSale/{productId}
 
 # DEMO ON AZURE
 ### http://storeapicoding.azurewebsites.net/swagger/index.html
