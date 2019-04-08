@@ -83,4 +83,9 @@ PUT
 PUT
 /api/Products/AddSale/{productId,quantity}
 
+# DEMO ON AZURE
+### http://storeapicoding.azurewebsites.net/swagger/index.html
+
+# UNIT TEST AND POSTMAN INTEGRATION TESTS
+there are in place some unit tests and integration tests in te folder for project integration tests are some collections for postman that includes environment variables in order to test the main features of the api to avoid regresions with unit testing. 
 
