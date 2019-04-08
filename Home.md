@@ -3,7 +3,12 @@
 # General and simple documentation
 the api should start automatically and seed database with EF core migrations and Polly library for retry and availability with resiliency approach.
 
+Basic requirements
 ## Start Visual studio as administrator.
+## Optional if the web api does not starts due to missing https certificate, 
+   enable https development certificates run command > dotnet dev-certs https
+## Optional if the web api does not starts try using StoreApi instead of IIS express for debugging. 
+
 
 # Design pattern and naming convention 
 ### Description
