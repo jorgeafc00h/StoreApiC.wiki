@@ -89,3 +89,11 @@ PUT
 # UNIT TEST AND POSTMAN INTEGRATION TESTS
 there are in place some unit tests and integration tests in te folder for project integration tests are some collections for postman that includes environment variables in order to test the main features of the api to avoid regresions with unit testing. 
 
+in the project integration testing you can find postman collection that should contains 
+
+### Collection 
+StoreApi Coding Test.postman_collection.json
+
+### Environments (both for local test and Azure demo api)
+StoreApi.postman_environment.json
+storeapi-Azure.postman_environment.json
