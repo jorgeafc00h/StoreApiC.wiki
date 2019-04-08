@@ -30,7 +30,8 @@ contains integration tests to validate the auth. logic and business logic using 
 
 https://docs.microsoft.com/en-us/aspnet/core/web-api/advanced/analyzers?view=aspnetcore-2.2&tabs=visual-studio
 
-Identity Implementation Identity Server
+#Identity Implementation Identity Server
+web api is secured with the integrated IdentityServer4 for asp.net core using dependency injection
 
 Official Documentation
 https://identityserver.io/
