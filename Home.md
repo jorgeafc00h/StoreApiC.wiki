@@ -34,3 +34,40 @@ Identity Implementation Identity Server
 
 Official Documentation
 https://identityserver.io/
+
+# Swagger endpint for testing
+
+https://localhost:44373/swagger
+
+Api Endoints
+Identity
+
+GET
+/api/Identity
+GET
+/api/Identity/Adminclaims
+GET
+/api/Identity/UserClaims
+Products
+
+GET
+/api/Products
+POST
+/api/Products
+GET
+/api/Products/{id}
+DELETE
+/api/Products/{id}
+GET
+/api/Products/productlog/{id}
+GET
+/api/Products/search/{keywords}
+POST
+/api/Products/search/{filter}
+PUT
+/api/Products/AddStock/{productId,quantity}
+PUT
+/api/Products/RemoveStock/{productId,quantity}
+PUT
+/api/Products/AddSale/{productId,quantity}
+
